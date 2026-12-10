@@ -1,0 +1,23 @@
+[
+  {
+    "repository": "freeCodeCamp/freeCodeCamp",
+    "description": "freeCodeCamp.org's open-source codebase and curriculum.",
+    "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+    "language": "TypeScript",
+    "starred_at": "2025-01-15"
+  },
+  {
+    "repository": "microsoft/vscode",
+    "description": "Visual Studio Code.",
+    "url": "https://github.com/microsoft/vscode",
+    "language": "TypeScript",
+    "starred_at": "2025-02-03"
+  },
+  {
+    "repository": "sindresorhus/awesome",
+    "description": "A curated list of awesome things.",
+    "url": "https://github.com/sindresorhus/awesome",
+    "language": "Markdown",
+    "starred_at": "2025-03-21"
+  }
+]
